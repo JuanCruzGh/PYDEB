@@ -1,6 +1,6 @@
-MIT License
+MIT License (code: scripts/)
 
-Copyright (c) 2026 JuanCruzGh
+Copyright (c) 2026 Ghilardi Truffa et al.
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -19,3 +19,8 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+The model core (scripts/PYDEB_rev1/DEBmodel.py, debristemp.py and the
+bare-ice scheme of CleanIceModel.py) is a Python translation of the DEB-Model
+MATLAB code by T. Reid (University of Dundee, 2010), as extended by C. Fyffe
+(2011). Cite Reid and Brock (2010) and Fyffe et al. (2014) when using it.

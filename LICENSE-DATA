@@ -1,0 +1,20 @@
+Data license (datasets/ and outputs/)
+
+The data collected or produced by the authors (automatic weather station
+series, ablation stakes, HOBO debris temperatures, UAV DEMs and orthomosaic
+crops, ANDESMAG facies maps, site elevations, model forcings and model
+outputs) are licensed under the Creative Commons Attribution 4.0
+International license (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+
+Third-party data keep their own licenses and attribution requirements; see
+the "Data sources and licenses" section of README.md:
+  - ERA5-Land hourly wind, extracted at Horcones Superior Glacier
+    (Copernicus Climate Change Service)
+  - Copernicus DEM GLO-30, used only to derive the geoid undulation in
+    site_elevations_egm2008.csv
+  - SRTM 30 m DEM of the Central Andes (dem_hs_rsun_clip.tif)
+
+Not included: the Pléiades stereo DEM and orthoimage (Airbus Defence and
+Space; licensed imagery that cannot be redistributed) and the map layers of
+Fig. 1 (glacier inventories of Argentina and Chile, Mendoza River basin and
+Horcones Superior outlines, Natural Earth country boundaries).
