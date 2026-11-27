@@ -1,0 +1,27 @@
+# Conda environment for PYDEB v1.0.1
+#   conda env create -f environment.yml
+#   conda activate pydeb
+# Versions are those used to produce the published outputs (tested with
+# Python 3.10). The scripts are written as Spyder cells (# %%) but also run
+# as plain scripts from the scripts/ folder.
+name: pydeb
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - numpy=2.2
+  - pandas=2.3
+  - scipy=1.15
+  - matplotlib=3.10
+  - openpyxl=3.1          # Excel inputs (AWS series, stakes)
+  - rasterio=1.4
+  - pyproj=3.7
+  - geopandas=1.1
+  - shapely=2.1
+  - pyogrio=0.11
+  - xarray=2025.4         # ERA5-Land, only if era5_land_viento_horcones.csv is rebuilt
+  - netcdf4               # idem
+  - spyder-kernels        # optional: run the cells from Spyder
+  - pip
+  - pip:
+      - earthengine-api   # optional: albedo_estimation.py, only to re-download reflectance
