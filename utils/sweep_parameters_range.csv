@@ -1,0 +1,13 @@
+site;parameter;low;high;percentile_low;percentile_high;n_grid;spacing;source;note
+4400_DC;k_d;0.868;1.155;P10;P90;12;linear;k por amplitud termica de los HOBO de 4400-DC (Horton et al., 1983), n = 33;
+4500_T;k_d;0.868;1.155;P10;P90;1;linear;k fijo = k adoptado en 4400-DC (D19.6), low-high es el rango de 4400-DC (HOBO, Horton et al., 1983, n = 33);No se barre: detrito delgado, las balizas no restringen k
+4500_DC;k_d;0.849;1.424;P10;P90;12;linear;k por amplitud termica de los HOBO de 4500-DC (Horton et al., 1983), n = 29;
+4600_T;k_d;0.868;1.155;P10;P90;1;linear;k fijo = k adoptado en 4400-DC (D19.6), low-high es el rango de 4400-DC (HOBO, Horton et al., 1983, n = 33);No se barre: detrito delgado, las balizas no restringen k
+4400_DC;z_0_d;0.00064;0.67018;P10;P90;12;log;z0 por microtopografia (Rounce et al., 2015) sobre DEM de dron feb-2024 (DEM_HS_17_02.tif), n = 77;
+4500_T;z_0_d;0.00388;0.02782;P10;P90;25;log;z0 por microtopografia (Rounce et al., 2015) sobre DEM de dron feb-2024 (DEM_HS_17_02.tif), n = 148;
+4500_DC;z_0_d;0.0052;0.13873;P10;P90;12;log;z0 por microtopografia (Rounce et al., 2015) sobre DEM de dron feb-2024 (DEM_HS_18_02.tif), n = 191;
+4600_T;z_0_d;0.02312;0.2117;P10;P90;25;log;z0 por microtopografia (Rounce et al., 2015) sobre DEM de dron feb-2024 (DEM_HS_18_02.tif), n = 196;
+4500_I;z_0_d;0.00316;0.2;P10;literatura;25;log;z0 por microtopografia (Rounce et al., 2015) sobre DEM de dron feb-2024 (DEM_HS_17_02.tif), n = 148;
+4500_I;albedo_i;0.32;0.32;fijo;fijo;1;linear;Mediana satelital nov-abr del hielo (Liang 2001 / Naegeli et al. 2017, albedo_estimation.py, D19.5);No se barre
+4600_I;z_0_d;0.00374;0.2;P10;literatura;25;log;z0 por microtopografia (Rounce et al., 2015) sobre DEM de dron feb-2024 (DEM_HS_18_02.tif), n = 196;
+4600_I;albedo_i;0.36;0.36;fijo;fijo;1;linear;Mediana satelital nov-abr del hielo (Liang 2001 / Naegeli et al. 2017, albedo_estimation.py, D19.5);No se barre
