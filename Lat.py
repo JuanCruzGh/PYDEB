@@ -21,7 +21,7 @@ def Lat(T_air, T_sfc, wind, q_air, RH_sfc, p_a, z_a, z_0, g, L_v, k_vk, Mair, Rg
     - z_a: altura de medición (m)
     - z_0: longitud de rugosidad (m)
     - g: gravedad (m/s²)
-    - L_v: calor latente de vaporización (J/kg)
+    - L_v: calor latente (J/kg): L_v o L_s según la fase (lo elige quien llama)
     - k_vk: constante de von Kármán (~0.41)
     - Mair: masa molar del aire (kg/mol)
     - Rgas: constante universal de los gases (J/mol·K)
@@ -57,20 +57,13 @@ def Lat(T_air, T_sfc, wind, q_air, RH_sfc, p_a, z_a, z_0, g, L_v, k_vk, Mair, Rg
         T_mean_K = 0.5 * (T_air_K + T_sfc_K)
         R_ib = g * (T_air - T_sfc) * (z_a - z_0) / (T_mean_K * wind**2)
 
-    # Corrección por estabilidad alta (flujo laminar cesa por encima de 0.2)
-    # if R_ib > 0.2:
-    #     R_ib = 0
-
-    # # Corrección por inestabilidad extrema
-    # if R_ib < -1:
-    #     R_ib = 0
-    
     # Corrección por estabilidad alta (supresión turbulenta total; ver H.py)
     if R_ib > 0.2:
         return 0.0
-    # Corrección por inestabilidad extrema (se mantiene tratamiento original)
+    # Inestabilidad extrema: Ri se acota en -1 para que phi sea continua
+    # (phi = 17**0.75 = 8.4), sin salto a neutro en Ri = -1 (decisión D9.2).
     if R_ib < -1:
-        R_ib = 0
+        R_ib = -1
 
     # Función de estabilidad (phi)
     if R_ib >= 0:

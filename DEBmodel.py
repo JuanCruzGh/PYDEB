@@ -79,12 +79,11 @@ def DEBmodel(timestep, Sdown, Ldown, T_a, u, q_a, RH_sfc, r,
     LE_out    : float  - latent heat flux (W/m²)
     P_out     : float  - rainfall heat flux (W/m²)
     """
-
-    # -------------------------------------------------------------------------
-    # Guard check carried over from MATLAB (incomplete in original — placeholder)
-    # -------------------------------------------------------------------------
-    if T_s_in < -237.3:
-        pass  # Guard check from original MATLAB (no action defined — add handling if needed)
+    # Superficie del detrito húmeda (saturada, LE activo) si llueve; con la
+    # HR del aire en 100 % ya lo está (RH_sfc = HR del aire). En las demás
+    # horas Lat.py da LE = 0 (decisión D10.1).
+    if r > 0.0:
+        RH_sfc = 100.0
 
     # -------------------------------------------------------------------------
     # Layer thickness
@@ -161,7 +160,6 @@ def DEBmodel(timestep, Sdown, Ldown, T_a, u, q_a, RH_sfc, r,
             Ts[n + 1] = Ts[n] + 1
         if Ts[n + 1] - Ts[n] < -1:
             Ts[n + 1] = Ts[n] - 1
-
 
         n += 1
 

@@ -1,8 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Created on Sun Jul 27 12:51:55 2025
-
-@author: ThinkPad
+G.py: flujo de calor conductivo en la capa superficial del detrito.
 """
 
 def G(Ts, Td1, k_d, h):
