@@ -1,3 +1,5 @@
+> **Note:** the datasets needed to run this code are archived in the Zenodo repository [doi:10.5281/zenodo.24591589](https://doi.org/10.5281/zenodo.24591589), not in this GitHub repository.
+
 # PYDEB v1.0.1 — code and data for "Debris-driven ablation in the Horcones Superior Glacier, Central Andes of Argentina"
 
 This package contains the exact code, input data and outputs used in
